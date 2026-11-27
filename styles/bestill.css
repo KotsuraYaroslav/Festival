@@ -277,13 +277,30 @@
   font-weight: 600;
   letter-spacing: -.04em;
 }
+@media (max-width: 900px) {
+  .booking-intro {
+    grid-template-columns: 1fr .8fr;
+    gap: 5%;
+    padding-right: 7%;
+    padding-left: 7%;
+  }
+  .booking-intro h1 {
+    font-size: 72px;
+  }
+  .booking-section {
+    gap: 32px;
+  }
+  .order-card {
+    padding: 22px;
+  }
+}
 @media (max-width: 700px) {
   .booking-intro {
     display: block;
     padding: 52px 7%;
   }
   .booking-intro h1 {
-    font-size: 60px;
+    font-size: clamp(52px, 14vw, 68px);
   }
   .booking-note {
     min-height: 220px;
@@ -292,6 +309,7 @@
   }
   .booking-section {
     display: block;
+    width: 86%;
     padding: 60px 0;
   }
   .booking-form {
@@ -299,5 +317,19 @@
   }
   .booking-fields {
     grid-template-columns: 1fr;
+  }
+  .booking-heading h2 {
+    font-size: 42px;
+  }
+  .ticket-option {
+    grid-template-columns: 22px 1fr auto;
+    gap: 10px;
+    padding: 14px 12px;
+  }
+  .ticket-price {
+    font-size: 13px;
+  }
+  .order-card h2 {
+    font-size: 42px;
   }
 }

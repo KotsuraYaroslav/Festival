@@ -192,6 +192,18 @@
   color: #b77b22;
   font-style: normal;
 }
+@media (max-width: 900px) {
+  .schedule-row {
+    grid-template-columns: 75px 1fr 110px 20px;
+  }
+  .artist-feature-copy {
+    padding: 42px;
+  }
+  .artist-feature-copy h1,
+  .artist-feature-copy h2 {
+    font-size: 56px;
+  }
+}
 @media (max-width: 700px) {
   .artist-feature {
     min-height: 0;
@@ -219,8 +231,25 @@
   .day-tabs {
     gap: 16px;
   }
+  .day-schedule {
+    padding: 58px 0 64px;
+  }
+  .schedule-row {
+    grid-template-columns: 55px 1fr 18px;
+    gap: 8px;
+  }
+  .schedule-row h3 {
+    font-size: 18px;
+  }
+  .schedule-row p {
+    line-height: 1.5;
+  }
   .artists-cta {
     align-items: flex-start;
     flex-direction: column;
+    padding: 48px 7%;
+  }
+  .artists-cta h2 {
+    font-size: 38px;
   }
 }

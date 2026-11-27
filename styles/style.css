@@ -386,3 +386,125 @@ footer small {
   font-size: 8px;
   letter-spacing: .12em;
 }
+
+@media (max-width: 900px) {
+  .hero h1 {
+    font-size: 84px;
+  }
+  .artist-card {
+    height: 340px;
+  }
+  .artist-info {
+    left: 16px;
+  }
+  .artist-info h3 {
+    font-size: 30px;
+  }
+  .venue {
+    gap: 5%;
+  }
+  .venue-copy h2 {
+    font-size: 52px;
+  }
+  .venue-map {
+    min-height: 300px;
+  }
+  .artist-feature {
+    min-height: 650px;
+  }
+  .artist-feature-copy {
+    padding: 40px;
+  }
+  .artist-feature-copy h1,
+  .artist-feature-copy h2 {
+    font-size: 56px;
+  }
+}
+
+@media (max-width: 700px) {
+  .topbar {
+    height: auto;
+    min-height: 68px;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding: 12px 5%;
+  }
+  .topbar nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: start;
+    gap: 20px;
+    padding: 5px 0;
+  }
+  .nav-cta {
+    padding: 10px 13px;
+  }
+  .hero {
+    height: 600px;
+    min-height: 0;
+  }
+  .hero-copy {
+    top: 16%;
+    right: 6%;
+    left: 7%;
+  }
+  .hero h1 {
+    font-size: clamp(58px, 16vw, 82px);
+  }
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .lineup {
+    padding: 60px 7%;
+  }
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .section-heading h2 {
+    font-size: 42px;
+  }
+  .artist-grid {
+    grid-template-columns: 1fr;
+  }
+  .artist-card {
+    height: 390px;
+  }
+  .venue {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 60px 7%;
+  }
+  .venue-copy h2 {
+    font-size: 52px;
+  }
+  .venue-map {
+    min-height: 260px;
+  }
+  footer {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 28px 7%;
+  }
+  .artist-feature {
+    display: block;
+    min-height: 0;
+  }
+  .artist-feature.image-right .artist-feature-image {
+    order: 0;
+  }
+  .artist-feature-image {
+    height: 58vh;
+    min-height: 300px;
+  }
+  .artist-feature-copy {
+    padding: 42px 7%;
+  }
+  .artist-feature-copy h1,
+  .artist-feature-copy h2 {
+    font-size: 48px;
+  }
+}
